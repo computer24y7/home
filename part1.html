@@ -1,138 +1,233 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        body{
-            margin:0;
-            padding:0;
-            background:linear-gradient(to right, rgba(0, 0, 139,0.2), lightblue);
-        }
-        .top1{
-            width:100%;
-           min-height:10vh;
-            background-color:darkblue;
-            color:white;
-            font-size:40px;
-            text-align: center;
-            padding-top:20px;
-        }
-        @media (max-width:600px){
-            .top1{
-            width:100%;
-           min-height:5vh;
-            background-color:darkblue;
-            color:white;
-            font-size:30px;
-            text-align: center;
-            padding-top:10px;
-        }
-        .top2{
-            display:flex;
-            flex-wrap:wrap;  
-            
-            
-        }
-        .top3 img{
-            height:150px;
-            
-        }
-        }
-        
-        .top3{
-            margin:5px;
-            padding:15px;
-            background-color:rgba(128, 128, 128,0.2);
-            border:2px solid black;
-        }
-        .top3 img{
-            width:100%;
-            height:250px;
-            border-radius:10px;
-            box-shadow:5px 5px 20px rgba(255, 0, 0,0.5);
-            transition:all 0.3s ease;
-           
-        }
-        .top3 img:hover{
-            transform:translateY(-10px);
-            
-        }
-        .top2{
-            display:flex;
-            flex-wrap:wrap;
-            margin-left:5%;
-            margin-top:1%;
-            justify-content: space-around;
-        }
-        .top3 p{
-            text-align:center;
-            margin-bottom:0px;
-            word-spacing:70px;   
-        }
-        .top3 button{
-            background-color:blue;
-            color:white;
-            font-size:20px;
-            padding:8px;
-            border-radius:15px;
-        }
-       .top3 h1{
-            margin:0px;
-            font-size:20px;
-           text-align:center;
-           color:white;
-       }
-        .top3 button:hover{ 
-            background-color:darkblue;
-            
-        }
-    .top3 a{
-        color:white;
-        text-decoration-line: none;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BCA Part-1 | Study Materials</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eaf2ff, #dceeff, #f5f7ff);
+    color: #1e293b;
+}
+
+/* Header */
+
+.header {
+    background: linear-gradient(120deg, #071952, #0b4f9c);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+    font-size: clamp(25px, 4vw, 40px);
+    letter-spacing: 1px;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #dbeafe;
+}
+
+/* Main Container */
+
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+/* Subject Grid */
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+/* Subject Card */
+
+.subject-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.10);
+    transition: 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+.subject-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.17);
+}
+
+/* Image */
+
+.subject-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.subject-card:hover img {
+    transform: scale(1.04);
+}
+
+/* Subject Title */
+
+.subject-card h2 {
+    font-size: 17px;
+    min-height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    color: #102a63;
+}
+
+/* Button */
+
+.subject-card a {
+    display: inline-block;
+    margin: 0 0 20px;
+    padding: 11px 25px;
+    background: linear-gradient(120deg, #0755c9, #082b80);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.subject-card a:hover {
+    background: #061b55;
+    transform: scale(1.05);
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #071952;
+    color: white;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .header {
+        padding: 25px 10px;
     }
-    </style>
+
+    .container {
+        width: 90%;
+        margin: 22px auto;
+    }
+
+    .subject-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .subject-card img {
+        height: 200px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <div class="top1">
-        Welcome Part-1 Students
+
+<!-- Header -->
+
+<header class="header">
+    <h1>Welcome Part-1 Students</h1>
+    <p>BCA Study Materials & Learning Resources</p>
+</header>
+
+<!-- Subjects -->
+
+<main class="container">
+
+<div class="subject-grid">
+
+    <div class="subject-card">
+        <img src="fm1.png" alt="Computer Fundamental">
+        <h2>COMPUTER FUNDAMENTAL</h2>
+        <a href="https://computer24y7.github.io/fundamental/">Click Here</a>
     </div>
-    <div class="top2">
-        <div class="top3">
-            <img src="cf.png"><h1> COMPUTER FUNDAMENTAL</h1>
-            <p><button><a href="https://computer24y7.github.io/fundamental/"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="ms.jpg"><h1> MS-OFFICE</h1>
-            <p><button><a href="c1.pdf"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="htmlg.png"><h1> HTML</h1>
-            <p><button><a href="https://computer24y7.github.io/html/"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="cssg.png"><h1> CSS</h1>
-            <p><button><a href="https://computer24y7.github.io/css/"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="JS.png"><h1>JAVA SCRIPT</h1>
-            <p><button><a href="c1.pdf"> Click Here </a></button></p>
-        </div>
-        
-         <div class="top3">
-            <img src="cg.png"><h1> C PROGRAMMING</h1>
-            <p><button><a href="https://computer24y7.github.io/c/"> Click Here </a></button></p>
-        </div>
-         <div class="top3">
-            <img src="sad.png"><h1> SOFTWARE ANALYSIS AND DESIGN</h1>
-            <p><button><a href="c1.pdf"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="os.jpg"><h1> OPERATING SYSTEM</h1>
-            <p><button><a href="c1.pdf"> Click Here </a></button></p>
-        </div>
-       
+
+    <div class="subject-card">
+        <img src="ms1.jpg" alt="MS Office">
+        <h2>MS OFFICE</h2>
+        <a href="c1.pdf">Click Here</a>
     </div>
+
+    <div class="subject-card">
+        <img src="html1.png" alt="HTML">
+        <h2>HTML</h2>
+        <a href="https://computer24y7.github.io/html/">Click Here</a>
+    </div>
+
+    <div class="subject-card">
+        <img src="css1.jpg" alt="CSS">
+        <h2>CSS</h2>
+        <a href="https://computer24y7.github.io/css/">Click Here</a>
+    </div>
+
+    <div class="subject-card">
+        <img src="JS1.png" alt="JavaScript">
+        <h2>JAVA SCRIPT</h2>
+        <a href="c1.pdf">Click Here</a>
+    </div>
+
+    <div class="subject-card">
+        <img src="cg.png" alt="C Programming">
+        <h2>C PROGRAMMING</h2>
+        <a href="https://computer24y7.github.io/c/">Click Here</a>
+    </div>
+
+    <div class="subject-card">
+        <img src="sad1.png" alt="Software Analysis and Design">
+        <h2>SOFTWARE ANALYSIS AND DESIGN</h2>
+        <a href="c1.pdf">Click Here</a>
+    </div>
+
+    <div class="subject-card">
+        <img src="os1.jpg" alt="Operating System">
+        <h2>OPERATING SYSTEM</h2>
+        <a href="c1.pdf">Click Here</a>
+    </div>
+
+</div>
+
+</main>
+
+<!-- Footer -->
+
+<footer class="footer">
+    © 2026 | BCA Study Materials | All Rights Reserved
+</footer>
+
 </body>
 </html>
