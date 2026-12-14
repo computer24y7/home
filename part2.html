@@ -94,46 +94,99 @@
     }
     </style>
 </head>
+
 <body>
     <div class="top1">
         Welcome Part-2 Students
     </div>
+
     <div>
-        <Marquee behavior="alternate">Second Phase Syllabus - <a href="PART2SYLLABUS.pdf">Click Me</a>
-        </Marquee></div>
-    <div class="top2">
-        <div class="top3">
-            <img src="dsa.png"><h1> Data Structure Using C</h1>
-            <p><button><a href="https://computer24y7.github.io/dsa/"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="cnit.png"><h1> Computer Network & Internet</h1>
-            <p><button><a href="https://computer24y7.github.io/network/"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="c++.png"><h1> C++</h1>
-            <p><button><a href="https://computer24y7.github.io/c-/"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="java.png"><h1> Core Java</h1>
-            <p><button><a href="#"> Click Here </a></button></p>
-        </div>
-        <div class="top3">
-            <img src="python.png"><h1>Python</h1>
-            <p><button><a href="c1.pdf"> Click Here </a></button></p>
-        </div>
-        
-         <div class="top3">
-            <img src="gate.png"><h1> Digital System</h1>
-            <p><button><a href="https://computer24y7.github.io/digitalsystem/"> Click Here </a></button></p>
-        </div>
-         <div class="top3">
-            <img src="archi.png"><h1> computer organization & architecture</h1>
-            <p><button><a href="c1.pdf"> Click Here </a></button></p>
-        </div>
-        
-       
+        <marquee behavior="alternate">
+            Second Phase Syllabus -
+            <a href="PART2SYLLABUS.pdf">Click Me</a>
+        </marquee>
     </div>
+
+    <div class="top2">
+
+        <div class="top3">
+            <img src="dsa.png">
+            <h1>Data Structure Using C</h1>
+            <p><button onclick="checkPassword('https://computer24y7.github.io/dsa/')">
+                Click Here
+            </button></p>
+        </div>
+
+        <div class="top3">
+            <img src="cnit.png">
+            <h1>Computer Network & Internet</h1>
+            <p><button onclick="checkPassword('https://computer24y7.github.io/network/')">
+                Click Here
+            </button></p>
+        </div>
+
+        <div class="top3">
+            <img src="c++.png">
+            <h1>C++</h1>
+            <p><button onclick="checkPassword('https://computer24y7.github.io/c-/')">
+                Click Here
+            </button></p>
+        </div>
+
+        <div class="top3">
+            <img src="java.png">
+            <h1>Core Java</h1>
+            <p><button onclick="checkPassword('#')">
+                Click Here
+            </button></p>
+        </div>
+
+        <div class="top3">
+            <img src="python.png">
+            <h1>Python</h1>
+            <p><button onclick="checkPassword('c1.pdf')">
+                Click Here
+            </button></p>
+        </div>
+
+        <div class="top3">
+            <img src="gate.png">
+            <h1>Digital System</h1>
+            <p><button onclick="checkPassword('https://computer24y7.github.io/digitalsystem/')">
+                Click Here
+            </button></p>
+        </div>
+
+        <div class="top3">
+            <img src="archi.png">
+            <h1>Computer Organization & Architecture</h1>
+            <p><button onclick="checkPassword('c1.pdf')">
+                Click Here
+            </button></p>
+        </div>
+
+    </div>
+
+    <script>
+        function checkPassword(link) {
+
+            let password = prompt("Please Enter Password:");
+
+            if (password === "bca2025") {
+
+                if (link !== "#") {
+                    window.open(link, "_blank");
+                }
+
+            } else if (password !== null) {
+
+                alert("Incorrect Password! Please Try Again.");
+
+            }
+        }
+    </script>
+
 </body>
+
 </html>
 
